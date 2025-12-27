@@ -1,0 +1,7 @@
+com\examly\springapp\repository\ProductRepo.class
+com\examly\springapp\service\FeedbackService.class
+com\examly\springapp\repository\UserRepo.class
+com\examly\springapp\service\ProductService.class
+com\examly\springapp\service\CategoryServiceImpl.class
+com\examly\springapp\repository\RatingRepo.class
+com\examly\springapp\service\FeedbackServiceImpl.class
